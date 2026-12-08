@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MATLAB Fast C3D Reader"
+authors:
+  - family-names: "Pasotti"
+    given-names: "Andrea"
+abstract: >-
+  High-performance pure-MATLAB binary readers for .c3d motion capture files (3D marker coordinates, camera masks, residuals, and analog channels) with zero external dependencies.
+keywords:
+  - c3d
+  - motion-capture
+  - biomechanics
+  - binary-parser
+  - matlab
+license: MIT
+repository-code: "https://github.com/andreapasotti-eng/matlab-fast-c3d-reader"

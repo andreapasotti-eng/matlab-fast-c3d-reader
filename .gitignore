@@ -1,0 +1,35 @@
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.mex*
+slprj/
+*.slxc
+
+# Experimental, clinical, and binary data (excluded for privacy and size)
+*.mat
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.c3d
+*.tdf
+*.h5
+*.dcm
+*.fta
+*.db
+
+# Figures, exports, and media
+*.fig
+*.pdf
+*.png
+!docs/*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.avi
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
