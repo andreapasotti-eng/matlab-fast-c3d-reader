@@ -35,6 +35,8 @@ run('examples/demo_c3d_reader.m');
 
 ## Benchmark (GNU Octave 11.3.0, Apple Silicon)
 
+![C3D Reader Benchmark](docs/benchmark_c3d.png)
+
 Measured via `benchmark_c3d(3, false)` on synthetic `.c3d` files (warm-up + median of 3 runs) against a standard unvectorized per-marker loop baseline (`naive_baseline`):
 
 | Dataset | Size (MB) | Reader | Median Time (ms) | Throughput (MB/s) | Speedup vs Naive |
