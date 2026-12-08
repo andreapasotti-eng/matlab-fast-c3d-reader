@@ -2,6 +2,8 @@
 
 High-performance pure-MATLAB & GNU Octave binary parser for `.c3d` motion capture files (3D marker trajectories, camera masks, residuals, and analog channels) with zero external dependencies (no BTK or ezc3d required).
 
+> Looking for Python / NumPy? Check out the sister repository: [`python-fast-c3d-reader`](https://github.com/andreapasotti-eng/python-fast-c3d-reader).
+
 ## Features
 
 - Supports floating-point (`Scale < 0`) and 16-bit integer (`Scale >= 0`) `.c3d` formats
